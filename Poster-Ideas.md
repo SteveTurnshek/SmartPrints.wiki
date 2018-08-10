@@ -22,4 +22,3 @@ Other Potentials:
 - How to escape a conversation (or other socially awkward tips)
 - When/which fabrics shrink and how to wash stuff in general
 - Passive language learning posters
-- 
