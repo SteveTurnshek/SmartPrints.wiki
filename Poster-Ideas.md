@@ -11,6 +11,7 @@
 - Education
 - Fitness & Health
 - Humor
+- Art
 
 **In Progress:**
 - Calorie counting poster (exercise equivalent for eating food)
