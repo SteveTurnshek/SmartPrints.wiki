@@ -22,3 +22,13 @@ Other Potentials:
 - How to escape a conversation (or other socially awkward tips)
 - When/which fabrics shrink and how to wash stuff in general
 - Passive language learning posters
+- How not to spoil food/how long food lasts
+- How to start a destructive argument
+- Life hacks
+- Why to floss - brushing vs flossing
+- Exercise while sitting in car/office
+- How common devices/objects work
+- 1066 + all that history
+- AR poster of historical borders
+- Exercise without noticing it
+>- Give your cat a pill 
