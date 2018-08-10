@@ -31,4 +31,4 @@ Other Potentials:
 - 1066 + all that history
 - AR poster of historical borders
 - Exercise without noticing it
->- Give your cat a pill 
+-- Give your cat a pill 
