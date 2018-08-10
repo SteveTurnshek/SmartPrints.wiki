@@ -1,16 +1,30 @@
-In Progress:
+**Purpose of a Poster:**
+- Constant reminder
+- Quickly reference something
+- Memorize something
+- Art piece
+  - Color options on everything
+  - Nice frames
+
+**Categories:**
+- Home Living
+- Education
+- Fitness & Health
+- Humor
+
+**In Progress:**
 - Calorie counting poster (exercise equivalent for eating food)
 - Square roots by hand
 
 
-Top Picks:
+**Top Picks:**
 - Recycling methods and Efficiency
 - Reduce, reuse, _then_ recycle
 - Monster guide - mythical or basement, bunch of ideas
 - General Science
 - Grammar
 
-Other Potentials:
+**Other Potentials:**
 - Leftover Meal Ideas
 - Cheapest Meal Ideas
 - Garbage landfill reminder
@@ -31,4 +45,11 @@ Other Potentials:
 - 1066 + all that history
 - AR poster of historical borders
 - Exercise without noticing it
--- Give your cat a pill 
+  - Give your cat a pill
+  - Unpowered mower
+  - Rearrange living room
+  - Carry children
+  - Dig a hole
+  - Fill a hole
+  - Get groceries
+  - Help someone move 
