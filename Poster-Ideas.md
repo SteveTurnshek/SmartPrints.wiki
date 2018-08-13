@@ -37,7 +37,8 @@
 - How to escape a conversation (or other socially awkward tips)
 - When/which fabrics shrink and how to wash stuff in general
 - Passive language learning posters
-- How not to spoil food/how long food lasts
+- How not to spoil food
+- How long food lasts and tell if it's spoiled
 - How to start a destructive argument
 - Life hacks
 - Why to floss - brushing vs flossing
