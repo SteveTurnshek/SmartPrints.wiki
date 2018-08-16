@@ -1,12 +1,12 @@
 Information:
--Calorie deficit theory
--Increasing metabolic rate
--Asterisk about average portion and bodyweight/lifts
--Average medium activity calorie burn per day
+*Calorie deficit theory
+*Increasing metabolic rate
+*Asterisk about average portion and bodyweight/lifts
+*Average medium activity calorie burn per day
 
 Exercises:
--Weights
--Bench Press
+*Weights
+*Bench Press
 -Deadlift
 -Squats
 -Rows
