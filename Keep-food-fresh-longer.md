@@ -1,0 +1,13 @@
+- line the bottom of the veggie drawer with paper towels to soak up liquid
+- clingfilm the stems of bananas
+- put an apple with your potatoes, but keep them away from other fruits
+- wash berries with a splash of vinegar in the water
+- don't refrigerate tomatoes
+- wrap celery in aluminum foil
+- keep fresh herbs in water like flowers
+- put a damp paper towel in the bag with your lettuce
+- soak limp lettuce in ice water to revive it
+- put dry rice in salt shaker to prevent clumping
+- put a chunk of bread in brown sugar to keep it soft
+- don't remove the stone from an unused 1/2 of avocado and put a little lemon juice on it
+- coat squash with a little vegetable oil and keep it in the pantry
