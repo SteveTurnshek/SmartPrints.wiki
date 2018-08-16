@@ -1,0 +1,1 @@
+* [Calorie Counting Poster](https://docs.google.com/document/d/1rhag8bQmpIhFiTydXlrgThaIXTeZvXCqX3cRe8y9Ou4/edit?usp=sharing)
