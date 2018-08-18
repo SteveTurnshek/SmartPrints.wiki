@@ -26,6 +26,7 @@
 - Grammar
 
 **Other Potentials:**
+- why sugar, salt, etc. should be avoided
 - Leftover Meal Ideas
 - Cheapest Meal Ideas
 - Garbage landfill reminder
