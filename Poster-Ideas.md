@@ -56,3 +56,4 @@
   - Fill a hole
   - Get groceries
   - Help someone move 
+- Animal intelligence scale
